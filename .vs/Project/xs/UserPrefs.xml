@@ -1,0 +1,27 @@
+﻿<Properties StartupConfiguration="{36DD7C60-2786-4E99-A881-C21E1B36103A}|Default">
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.ItemProperties.Project PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Project1/Score.cs">
+    <Files>
+      <File FileName="Project1/Order.cs" />
+      <File FileName="Project1/Price.cs" />
+      <File FileName="Project1/Pay.cs" />
+      <File FileName="Project1/Score.cs" Line="10" Column="1" />
+      <File FileName="Project1/RandomVoucher.cs" />
+      <File FileName="Project1/Text.cs" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__" />
+      </Pad>
+      <Pad Id="MonoDevelop.Debugger.WatchPad">
+        <State />
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+</Properties>

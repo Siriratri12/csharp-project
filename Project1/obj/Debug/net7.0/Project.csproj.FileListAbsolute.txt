@@ -1,0 +1,15 @@
+/Users/npray/Projects/Project1/Project1/bin/Debug/net7.0/Project
+/Users/npray/Projects/Project1/Project1/bin/Debug/net7.0/Project.deps.json
+/Users/npray/Projects/Project1/Project1/bin/Debug/net7.0/Project.runtimeconfig.json
+/Users/npray/Projects/Project1/Project1/bin/Debug/net7.0/Project.dll
+/Users/npray/Projects/Project1/Project1/bin/Debug/net7.0/Project.pdb
+/Users/npray/Projects/Project1/Project1/obj/Debug/net7.0/Project.csproj.AssemblyReference.cache
+/Users/npray/Projects/Project1/Project1/obj/Debug/net7.0/Project.GeneratedMSBuildEditorConfig.editorconfig
+/Users/npray/Projects/Project1/Project1/obj/Debug/net7.0/Project.AssemblyInfoInputs.cache
+/Users/npray/Projects/Project1/Project1/obj/Debug/net7.0/Project.AssemblyInfo.cs
+/Users/npray/Projects/Project1/Project1/obj/Debug/net7.0/Project.csproj.CoreCompileInputs.cache
+/Users/npray/Projects/Project1/Project1/obj/Debug/net7.0/Project.dll
+/Users/npray/Projects/Project1/Project1/obj/Debug/net7.0/refint/Project.dll
+/Users/npray/Projects/Project1/Project1/obj/Debug/net7.0/Project.pdb
+/Users/npray/Projects/Project1/Project1/obj/Debug/net7.0/Project.genruntimeconfig.cache
+/Users/npray/Projects/Project1/Project1/obj/Debug/net7.0/ref/Project.dll

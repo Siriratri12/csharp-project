@@ -1,0 +1,31 @@
+﻿<Properties StartupConfiguration="{36DD7C60-2786-4E99-A881-C21E1B36103A}|Default" GitUserInfo="UsingGIT">
+  <MonoDevelop.Ide.DebuggingService.Breakpoints />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Project1/Order.cs">
+    <Files>
+      <File FileName="Project1/Order.cs" Line="3" Column="2" />
+      <File FileName="Project1/Price.cs" Line="9" Column="30" />
+      <File FileName="Project1/Pay.cs" Line="108" Column="19" />
+      <File FileName="Project1/Score.cs" Line="10" Column="1" />
+      <File FileName="Project1/RandomVoucher.cs" Line="6" Column="37" />
+      <File FileName="Project1/Text.cs" Line="1" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Project1" expanded="True">
+            <Node name="Project" expanded="True">
+              <Node name="Order.cs" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+      <Pad Id="MonoDevelop.Debugger.WatchPad">
+        <State />
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Project PreferredExecutionTarget="MonoDevelop.Default" />
+  <MultiItemStartupConfigurations />
+</Properties>
